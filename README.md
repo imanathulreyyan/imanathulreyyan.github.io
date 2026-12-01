@@ -6,7 +6,7 @@ A single-page portfolio for **Imanathul Reyyan**, a BSc Applied Data Analytics s
 
 ## What the site shows
 
-- **Projects:** 8 of 19 planned projects are complete (5 Excel, 2 SQL, 1 Power BI). Each card shows the headline result, the main findings, the tools used and a link to its GitHub repository.
+- **Projects:** 9 of 19 planned projects are complete (5 Excel, 2 SQL, 2 Power BI). Each card shows the headline result, the main findings, the tools used and a link to its GitHub repository.
 - **Progress:** a one-square-per-project chart, a progress bar and a breakdown by tool (Excel, SQL, Power BI, Combined).
 - **Method:** the four steps every project follows: clean, analyse, visualise, recommend.
 - **Skills, education and contact details.**
@@ -23,12 +23,13 @@ A single-page portfolio for **Imanathul Reyyan**, a BSc Applied Data Analytics s
 | 6 | Chinook Music Store Revenue Analysis | 35.5% of revenue comes from Rock | [sql-chinook-revenue-analysis](https://github.com/imanathulreyyan/sql-chinook-revenue-analysis) |
 | 7 | Sakila DVD Rental Analysis | 51.2% of returned rentals came back late | [sql-sakila-dvd-rental-analysis](https://github.com/imanathulreyyan/sql-sakila-dvd-rental-analysis) |
 | 10 | AdventureWorks Sales Dashboard | Revenue up 211% in Jan-Jun 2022 versus Jan-Jun 2021 | [powerbi-adventureworks-sales-dashboard](https://github.com/imanathulreyyan/powerbi-adventureworks-sales-dashboard) |
+| 11 | COVID-19 Global Tracker | 775.7M cases across 231 countries; 2022 holds 54.7% of all cases | [powerbi-covid-19-global-tracker](https://github.com/imanathulreyyan/powerbi-covid-19-global-tracker) |
 
 Every project includes a data check or cleaning log and a README with findings and limitations. Excel projects add an interactive dashboard; SQL projects add a commented `queries.sql` file; Power BI projects add the `.pbix` file and dashboard pages.
 
 ## Planned projects
 
-SQL (2 more): Northwind, Olist. Power BI (4 more): COVID-19, Olympics, Airbnb NYC, Sri Lanka Tourism. Combined (5): Online Retail RFM, Bank Marketing, Walmart, Zomato, World Happiness.
+SQL (2 more): Northwind, Olist. Power BI (3 more): Olympics, Airbnb NYC, Sri Lanka Tourism. Combined (5): Online Retail RFM, Bank Marketing, Walmart, Zomato, World Happiness.
 
 ## Tech
 

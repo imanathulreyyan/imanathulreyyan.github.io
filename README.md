@@ -6,7 +6,7 @@ A single-page portfolio for **Imanathul Reyyan**, a BSc Applied Data Analytics s
 
 ## What the site shows
 
-- **Projects:** 10 of 19 planned projects are complete (5 Excel, 3 SQL, 2 Power BI). Each card shows the headline result, the main findings, the tools used and a link to its GitHub repository.
+- **Projects:** 11 of 19 planned projects are complete (5 Excel, 4 SQL, 2 Power BI). Each card shows the headline result, the main findings, the tools used and a link to its GitHub repository.
 - **Progress:** a one-square-per-project chart, a progress bar and a breakdown by tool (Excel, SQL, Power BI, Combined).
 - **Method:** the four steps every project follows: clean, analyse, visualise, recommend.
 - **Skills, education and contact details.**
@@ -23,6 +23,7 @@ A single-page portfolio for **Imanathul Reyyan**, a BSc Applied Data Analytics s
 | 6 | Chinook Music Store Revenue Analysis | 35.5% of revenue comes from Rock | [sql-chinook-revenue-analysis](https://github.com/imanathulreyyan/sql-chinook-revenue-analysis) |
 | 7 | Sakila DVD Rental Analysis | 51.2% of returned rentals came back late | [sql-sakila-dvd-rental-analysis](https://github.com/imanathulreyyan/sql-sakila-dvd-rental-analysis) |
 | 8 | Northwind Trading Analysis | The top 25% of customers earn 67.4% of revenue | [sql-northwind-trading-analysis](https://github.com/imanathulreyyan/sql-northwind-trading-analysis) |
+| 9 | Olist E-commerce Delivery Analysis | Late orders are 8.1% of deliveries but 37.6% of 1-star reviews | [sql-olist-ecommerce-delivery-analysis](https://github.com/imanathulreyyan/sql-olist-ecommerce-delivery-analysis) |
 | 10 | AdventureWorks Sales Dashboard | Revenue up 211% in Jan-Jun 2022 versus Jan-Jun 2021 | [powerbi-adventureworks-sales-dashboard](https://github.com/imanathulreyyan/powerbi-adventureworks-sales-dashboard) |
 | 11 | COVID-19 Global Tracker | 775.7M cases across 231 countries; 2022 holds 54.7% of all cases | [powerbi-covid-19-global-tracker](https://github.com/imanathulreyyan/powerbi-covid-19-global-tracker) |
 
@@ -30,7 +31,7 @@ Every project includes a data check or cleaning log and a README with findings a
 
 ## Planned projects
 
-SQL (1 more): Olist. Power BI (3 more): Olympics, Airbnb NYC, Sri Lanka Tourism. Combined (5): Online Retail RFM, Bank Marketing, Walmart, Zomato, World Happiness.
+Power BI (3 more): Olympics, Airbnb NYC, Sri Lanka Tourism. Combined (5): Online Retail RFM, Bank Marketing, Walmart, Zomato, World Happiness.
 
 ## Tech
 

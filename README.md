@@ -6,7 +6,7 @@ A single-page portfolio for **Imanathul Reyyan**, a BSc Applied Data Analytics s
 
 ## What the site shows
 
-- **Projects:** 12 of 19 planned projects are complete (5 Excel, 4 SQL, 2 Power BI, 1 Combined). Each card shows the headline result, the main findings, the tools used and a link to its GitHub repository.
+- **Projects:** 13 of 19 planned projects are complete (5 Excel, 4 SQL, 3 Power BI, 1 Combined). Each card shows the headline result, the main findings, the tools used and a link to its GitHub repository.
 - **Progress:** a one-square-per-project chart, a progress bar and a breakdown by tool (Excel, SQL, Power BI, Combined).
 - **Method:** the four steps every project follows: clean, analyse, visualise, recommend.
 - **Skills, education and contact details.**
@@ -26,13 +26,14 @@ A single-page portfolio for **Imanathul Reyyan**, a BSc Applied Data Analytics s
 | 9 | Olist E-commerce Delivery Analysis | Late orders are 8.1% of deliveries but 37.6% of 1-star reviews | [sql-olist-ecommerce-delivery-analysis](https://github.com/imanathulreyyan/sql-olist-ecommerce-delivery-analysis) |
 | 10 | AdventureWorks Sales Dashboard | Revenue up 211% in Jan-Jun 2022 versus Jan-Jun 2021 | [powerbi-adventureworks-sales-dashboard](https://github.com/imanathulreyyan/powerbi-adventureworks-sales-dashboard) |
 | 11 | COVID-19 Global Tracker | 775.7M cases across 231 countries; 2022 holds 54.7% of all cases | [powerbi-covid-19-global-tracker](https://github.com/imanathulreyyan/powerbi-covid-19-global-tracker) |
+| 12 | 120 Years of Olympic History | 43.9% of all medals went to just five nations (USA, Russia, Germany, UK, France) | [powerbi-olympics-120-years-analysis](https://github.com/imanathulreyyan/powerbi-olympics-120-years-analysis) |
 | 15 | Online Retail Customer Segmentation (RFM) | 25.8% of customers (Champions) bring 67.7% of revenue | [excel-sql-powerbi-online-retail-rfm](https://github.com/imanathulreyyan/excel-sql-powerbi-online-retail-rfm) |
 
 Every project includes a data check or cleaning log and a README with findings and limitations. Excel projects add an interactive dashboard; SQL projects add a commented `queries.sql` file; Power BI projects add the `.pbix` file and dashboard pages; the Combined project uses all three.
 
 ## Planned projects
 
-Power BI (3 more): Olympics, Airbnb NYC, Sri Lanka Tourism. Combined (4 more): Bank Marketing, Walmart, Zomato, World Happiness.
+Power BI (2 more): Airbnb NYC, Sri Lanka Tourism. Combined (4 more): Bank Marketing, Walmart, Zomato, World Happiness.
 
 ## Tech
 

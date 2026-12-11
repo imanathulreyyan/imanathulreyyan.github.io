@@ -1,17 +1,17 @@
-# Imanathul Reyyan | Data Analytics Portfolio
+# 🌐 Imanathul Reyyan | Data Analytics Portfolio
 
-Live site: **https://imanathulreyyan.github.io**
+🔗 Live site: **https://imanathulreyyan.github.io**
 
 A single-page portfolio for **Imanathul Reyyan**, a BSc Applied Data Analytics student at the University of Colombo. It presents the data analytics projects I have completed, with the question, the key finding and a link to the full project repository for each one.
 
-## What the site shows
+## ✨ What the site shows
 
-- **Projects:** 14 of 19 planned projects are complete (5 Excel, 4 SQL, 4 Power BI, 1 Combined). Each card shows the headline result, the main findings, the tools used and a link to its GitHub repository.
-- **Progress:** a one-square-per-project chart, a progress bar and a breakdown by tool (Excel, SQL, Power BI, Combined).
-- **Method:** the four steps every project follows: clean, analyse, visualise, recommend.
-- **Skills, education and contact details.**
+- 📁 **Projects:** 15 of 19 planned projects are complete (5 Excel, 4 SQL, 4 Power BI, 2 Combined). Each card shows the headline result, the main findings, the tools used and a link to its GitHub repository.
+- 📈 **Progress:** a one-square-per-project chart, a progress bar and a breakdown by tool (Excel, SQL, Power BI, Combined).
+- 🧭 **Method:** the four steps every project follows: clean, analyse, visualise, recommend.
+- 🎓 **Skills, education and contact details.**
 
-## Completed projects
+## ✅ Completed projects
 
 | # | Project | Headline result | Repository |
 |---|---------|-----------------|------------|
@@ -29,27 +29,30 @@ A single-page portfolio for **Imanathul Reyyan**, a BSc Applied Data Analytics s
 | 12 | 120 Years of Olympic History | 43.9% of all medals went to just five nations (USA, Russia, Germany, UK, France) | [powerbi-olympics-120-years-analysis](https://github.com/imanathulreyyan/powerbi-olympics-120-years-analysis) |
 | 13 | Airbnb New York Market Analysis | Median nightly price of $150 in Manhattan against $65 in the Bronx | [powerbi-airbnb-nyc-market-analysis](https://github.com/imanathulreyyan/powerbi-airbnb-nyc-market-analysis) |
 | 15 | Online Retail Customer Segmentation (RFM) | 25.8% of customers (Champions) bring 67.7% of revenue | [excel-sql-powerbi-online-retail-rfm](https://github.com/imanathulreyyan/excel-sql-powerbi-online-retail-rfm) |
+| 16 | Bank Marketing Campaign Analysis | Retired customers aged 65+ say yes 47.2% of the time, against 11.27% overall | [excel-sql-powerbi-bank-marketing-campaign-analysis](https://github.com/imanathulreyyan/excel-sql-powerbi-bank-marketing-campaign-analysis) |
 
-Every project includes a data check or cleaning log and a README with findings and limitations. Excel projects add an interactive dashboard; SQL projects add a commented `queries.sql` file; Power BI projects add the `.pbix` file and dashboard pages; the Combined project uses all three.
+📋 Every project includes a data check or cleaning log and a README with findings and limitations. Excel projects add an interactive dashboard; SQL projects add a commented `queries.sql` file; Power BI projects add the `.pbix` file and dashboard pages; the Combined project uses all three.
 
-## Planned projects
+## 🗓️ Planned projects
 
-Power BI (1 more): Sri Lanka Tourism. Combined (4 more): Bank Marketing, Walmart, Zomato, World Happiness.
+📊 Power BI (1 more): Sri Lanka Tourism.
 
-## Tech
+🧩 Combined (3 more): Walmart, Zomato, World Happiness.
+
+## 🛠️ Tech
 
 HTML, CSS and vanilla JavaScript in a single `index.html` file. No frameworks, no build step and no dependencies. Fonts (Sora and Plus Jakarta Sans) load from Google Fonts.
 
-Features: dark and light theme, responsive layout, project filters, animated counters and a typing headline, keyboard-accessible controls, reduced-motion support, and SEO and Open Graph tags.
+🎨 Features: dark and light theme, responsive layout, project filters, animated counters and a typing headline, keyboard-accessible controls, reduced-motion support, and SEO and Open Graph tags.
 
-## Repository structure
+## 🗂️ Repository structure
 
 ```
 index.html   the whole site (HTML, CSS and JavaScript)
 README.md    this file
 ```
 
-## Update a project
+## ✏️ Update a project
 
 Open `index.html`, find the `window.PROJECTS` list and edit the entry. To mark a project as finished, change `status` to `"completed"` and fill in these fields:
 
@@ -67,16 +70,16 @@ Open `index.html`, find the `window.PROJECTS` list and edit the entry. To mark a
 
 Commit the change and GitHub Pages updates the site within a minute or two.
 
-## Run locally
+## ▶️ Run locally
 
 Open `index.html` in any browser. Nothing else is needed.
 
-## Deploy
+## 🚀 Deploy
 
 The repository is named `imanathulreyyan.github.io`, so GitHub Pages serves it at the address above. In **Settings > Pages**, set the source to **Deploy from a branch**, branch `main`, folder `/ (root)`.
 
-## Contact
+## 📬 Contact
 
-- Email: imanareyyan@gmail.com
-- LinkedIn: https://www.linkedin.com/in/imanathul-reyyan
-- GitHub: https://github.com/imanathulreyyan
+- 📧 Email: imanareyyan@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/imanathul-reyyan
+- 🐙 GitHub: https://github.com/imanathulreyyan

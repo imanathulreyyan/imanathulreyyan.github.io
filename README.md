@@ -6,7 +6,7 @@ A single-page portfolio for **Imanathul Reyyan**, a BSc Applied Data Analytics s
 
 ## ✨ What the site shows
 
-- 📁 **Projects:** 15 of 19 planned projects are complete (5 Excel, 4 SQL, 4 Power BI, 2 Combined). Each card shows the headline result, the main findings, the tools used and a link to its GitHub repository.
+- 📁 **Projects:** 16 of 19 planned projects are complete (5 Excel, 4 SQL, 4 Power BI, 3 Combined). Each card shows the headline result, the main findings, the tools used and a link to its GitHub repository.
 - 📈 **Progress:** a one-square-per-project chart, a progress bar and a breakdown by tool (Excel, SQL, Power BI, Combined).
 - 🧭 **Method:** the four steps every project follows: clean, analyse, visualise, recommend.
 - 🎓 **Skills, education and contact details.**
@@ -30,14 +30,15 @@ A single-page portfolio for **Imanathul Reyyan**, a BSc Applied Data Analytics s
 | 13 | Airbnb New York Market Analysis | Median nightly price of $150 in Manhattan against $65 in the Bronx | [powerbi-airbnb-nyc-market-analysis](https://github.com/imanathulreyyan/powerbi-airbnb-nyc-market-analysis) |
 | 15 | Online Retail Customer Segmentation (RFM) | 25.8% of customers (Champions) bring 67.7% of revenue | [excel-sql-powerbi-online-retail-rfm](https://github.com/imanathulreyyan/excel-sql-powerbi-online-retail-rfm) |
 | 16 | Bank Marketing Campaign Analysis | Retired customers aged 65+ say yes 47.2% of the time, against 11.27% overall | [excel-sql-powerbi-bank-marketing-campaign-analysis](https://github.com/imanathulreyyan/excel-sql-powerbi-bank-marketing-campaign-analysis) |
+| 17 | Walmart Weekly Sales Analysis | Thanksgiving sales are 41.3% above a normal week, and the unflagged week before Christmas is 68.5% above | [excel-sql-powerbi-walmart-weekly-sales-analysis](https://github.com/imanathulreyyan/excel-sql-powerbi-walmart-weekly-sales-analysis) |
 
-📋 Every project includes a data check or cleaning log and a README with findings and limitations. Excel projects add an interactive dashboard; SQL projects add a commented `queries.sql` file; Power BI projects add the `.pbix` file and dashboard pages; the Combined project uses all three.
+📋 Every project includes a data check or cleaning log and a README with findings and limitations. Excel projects add an interactive dashboard; SQL projects add a commented `queries.sql` file; Power BI projects add the `.pbix` file and dashboard pages; the Combined projects use all three.
 
 ## 🗓️ Planned projects
 
 📊 Power BI (1 more): Sri Lanka Tourism.
 
-🧩 Combined (3 more): Walmart, Zomato, World Happiness.
+🧩 Combined (2 more): Zomato, World Happiness.
 
 ## 🛠️ Tech
 

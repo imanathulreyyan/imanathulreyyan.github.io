@@ -6,7 +6,7 @@ A single-page portfolio for **Imanathul Reyyan**, a BSc Applied Data Analytics s
 
 ## ✨ What the site shows
 
-- 📁 **Projects:** 17 of 19 planned projects are complete (5 Excel, 4 SQL, 4 Power BI, 4 Combined). Each card shows the headline result, the main findings, the tools used and a link to its GitHub repository.
+- 📁 **Projects:** 18 of 19 planned projects are complete (5 Excel, 4 SQL, 5 Power BI, 4 Combined). Each card shows the headline result, the main findings, the tools used and a link to its GitHub repository.
 - 📈 **Progress:** a one-square-per-project chart, a progress bar and a breakdown by tool (Excel, SQL, Power BI, Combined).
 - 🧭 **Method:** the four steps every project follows: clean, analyse, visualise, recommend.
 - 🎓 **Skills, education and contact details.**
@@ -28,6 +28,7 @@ A single-page portfolio for **Imanathul Reyyan**, a BSc Applied Data Analytics s
 | 11 | COVID-19 Global Tracker | 775.7M cases across 231 countries; 2022 holds 54.7% of all cases | [powerbi-covid-19-global-tracker](https://github.com/imanathulreyyan/powerbi-covid-19-global-tracker) |
 | 12 | 120 Years of Olympic History | 43.9% of all medals went to just five nations (USA, Russia, Germany, UK, France) | [powerbi-olympics-120-years-analysis](https://github.com/imanathulreyyan/powerbi-olympics-120-years-analysis) |
 | 13 | Airbnb New York Market Analysis | Median nightly price of $150 in Manhattan against $65 in the Bronx | [powerbi-airbnb-nyc-market-analysis](https://github.com/imanathulreyyan/powerbi-airbnb-nyc-market-analysis) |
+| 14 | Sri Lanka Tourism Analysis | Median nightly price of $150 in Manhattan against $65 in the Bronx | [powerbi-srilanka-tourism-analysis][(https://github.com/imanathulreyyan/powerbi-airbnb-nyc-market-analysis)](https://github.com/imanathulreyyan/powerbi-airbnb-nyc-market-analysis) |
 | 15 | Online Retail Customer Segmentation (RFM) | 25.8% of customers (Champions) bring 67.7% of revenue | [excel-sql-powerbi-online-retail-rfm](https://github.com/imanathulreyyan/excel-sql-powerbi-online-retail-rfm) |
 | 16 | Bank Marketing Campaign Analysis | Retired customers aged 65+ say yes 47.2% of the time, against 11.27% overall | [excel-sql-powerbi-bank-marketing-campaign-analysis](https://github.com/imanathulreyyan/excel-sql-powerbi-bank-marketing-campaign-analysis) |
 | 17 | Walmart Weekly Sales Analysis | Thanksgiving sales are 41.3% above a normal week, and the unflagged week before Christmas is 68.5% above | [excel-sql-powerbi-bank-walmart-weekly-sales-analysis](https://github.com/imanathulreyyan/excel-sql-powerbi-bank-walmart-weekly-sales-analysis) |

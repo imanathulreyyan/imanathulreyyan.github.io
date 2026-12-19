@@ -6,7 +6,7 @@ A single-page portfolio for **Imanathul Reyyan**, a BSc Applied Data Analytics s
 
 ## ✨ What the site shows
 
-- 📁 **Projects:** 18 of 19 planned projects are complete (5 Excel, 4 SQL, 5 Power BI, 4 Combined). Each card shows the headline result, the main findings, the tools used and a link to its GitHub repository.
+- 📁 **Projects:** 19 of 19 planned projects are complete (5 Excel, 4 SQL, 5 Power BI, 5 Combined). Each card shows the headline result, the main findings, the tools used and a link to its GitHub repository.
 - 📈 **Progress:** a one-square-per-project chart, a progress bar and a breakdown by tool (Excel, SQL, Power BI, Combined).
 - 🧭 **Method:** the four steps every project follows: clean, analyse, visualise, recommend.
 - 🎓 **Skills, education and contact details.**

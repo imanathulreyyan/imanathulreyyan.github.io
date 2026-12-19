@@ -33,12 +33,9 @@ A single-page portfolio for **Imanathul Reyyan**, a BSc Applied Data Analytics s
 | 16 | Bank Marketing Campaign Analysis | Retired customers aged 65+ say yes 47.2% of the time, against 11.27% overall | [excel-sql-powerbi-bank-marketing-campaign-analysis](https://github.com/imanathulreyyan/excel-sql-powerbi-bank-marketing-campaign-analysis) |
 | 17 | Walmart Weekly Sales Analysis | Thanksgiving sales are 41.3% above a normal week, and the unflagged week before Christmas is 68.5% above | [excel-sql-powerbi-bank-walmart-weekly-sales-analysis](https://github.com/imanathulreyyan/excel-sql-powerbi-bank-walmart-weekly-sales-analysis) |
 | 18 | Zomato Bangalore Restaurants Analysis | Restaurants with table booking rate 0.54 stars higher (4.11 against 3.58) | [excel-sql-powerbi-zomato-restaurant-ratings-analysis](https://github.com/imanathulreyyan/excel-sql-powerbi-zomato-restaurant-ratings-analysis) |
+| 19 | World Happiness Report Analysis | Income recorded the strongest correlation with happiness at 0.78, followed by social support at 0.72. | [excel-sql-powerbi-world-happiness-report-analysis](https://github.com/imanathulreyyan/excel-sql-powerbi-world-happiness-report-analysis)) |
 
 📋 Every project includes a data check or cleaning log and a README with findings and limitations. Excel projects add an interactive dashboard; SQL projects add a commented `queries.sql` file; Power BI projects add the `.pbix` file and dashboard pages; the Combined projects use all three.
-
-## 🗓️ Planned projects
-
-🧩 Combined (1 more): World Happiness.
 
 ## 🛠️ Tech
 
